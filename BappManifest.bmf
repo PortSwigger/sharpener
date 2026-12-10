@@ -9,5 +9,5 @@ ProOnly: False
 Author: Soroush Dalili
 ShortDescription: Adds a number of UI and functional features to Burp Suite.
 EntryPoint: target_repo.jar
-BuildCommand: ./gradlew jar
+BuildCommand: ./gradlew --sharpener-acquire-toolchain; ./gradlew jar
 SupportedProducts: Pro, Community
